@@ -1,7 +1,5 @@
 # HTML CSS Dashboard
 
-![Dashboard Screenshot](images/screenshot.png) <!-- ضع صورة للمشروع هنا -->
-
 ## Overview
 This is a **fully responsive HTML & CSS dashboard template** designed for modern web applications. It includes a sidebar, header, widgets, project tables, social media stats, and more. The template is **mobile-friendly** and built with clean, reusable code.
 
